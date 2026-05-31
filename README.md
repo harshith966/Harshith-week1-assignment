@@ -1,1 +1,1 @@
-# Harshith-week1-assignment
+# week1-ai-assignment
